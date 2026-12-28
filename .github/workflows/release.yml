@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+env:
+  # Use a separate key pair to identify AWS activity from this repository.
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID_READABILITY_EXTRACTOR }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY_READABILITY_EXTRACTOR }}
+
 jobs:
   release:
     runs-on: ubuntu-latest
